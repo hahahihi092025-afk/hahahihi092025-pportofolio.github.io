@@ -1,0 +1,467 @@
+:root {
+    --primary-red: #DB1514;
+    --secondary-aqua: #00B7C2;
+    --white: #FFFFFF;
+    --orange-accent: #FF7A45;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: var(--white);
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Header and Navigation */
+header {
+    background-color: var(--white);
+    padding: 1rem 0;
+    border-bottom: 1px solid #eee;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: bold;
+    color: var(--primary-red);
+    text-decoration: none;
+}
+
+nav ul {
+    list-style: none;
+}
+
+nav ul li {
+    display: inline;
+    margin-left: 20px;
+}
+
+nav ul li a {
+    color: #555;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--primary-red);
+}
+
+/* Hero Section */
+.hero { 
+    background-color: var(--primary-red);
+    color: var(--white);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.profile-photo {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 5px solid var(--white);
+    margin-bottom: 20px;
+    object-fit: cover;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    margin-bottom: 10px;
+    color: var(--white);
+}
+
+.hero p {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--orange-accent);
+    color: var(--white);
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #e66a3d;
+}
+
+/* General Section Styling */
+section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+section:nth-child(odd) {
+    background-color: #f9f9f9;
+}
+
+h2 {
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    color: var(--primary-red);
+    position: relative;
+    display: inline-block;
+}
+
+h2::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -10px;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 4px;
+    background-color: var(--secondary-aqua);
+    border-radius: 2px;
+}
+
+/* Work Section */
+.work-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.work-item {
+    background-color: var(--white);
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.work-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.work-item h3 {
+    color: var(--secondary-aqua);
+    margin-bottom: 15px;
+    font-size: 1.8rem;
+}
+
+.work-item p {
+    color: #666;
+}
+
+/* Services Section */
+.services ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.services ul li {
+    background-color: var(--white);
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 25px 35px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--primary-red);
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.services ul li:hover {
+    background-color: var(--primary-red);
+    color: var(--white);
+}
+
+/* Testimonials Section */
+.testimonial-item {
+    background-color: var(--primary-red);
+    color: var(--white);
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 800px;
+    margin: 50px auto 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-item p {
+    font-size: 1.4rem;
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.testimonial-item span {
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+}
+
+.testimonial-whatsapp-btn {
+    background-color: #25D366; /* Warna WhatsApp hijau */
+    color: var(--white);
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    margin-top: 15px;
+}
+
+.testimonial-whatsapp-btn:hover {
+    background-color: #1DA851;
+    transform: translateY(-3px);
+}
+
+/* Blog Section */
+.blog-post {
+    background-color: var(--white);
+    border: 1px solid #eee;
+    border-radius: 8px;
+    padding: 30px;
+    margin: 30px auto;
+    max-width: 800px;
+    text-align: center; /* Mengubah perataan teks menjadi tengah */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.blog-post h3 {
+    color: var(--secondary-aqua);
+    margin-bottom: 10px;
+    font-size: 1.8rem;
+}
+
+.blog-post p {
+    color: #666;
+}
+.blog-image {
+    display: block;
+    margin: 0 auto 20px auto;
+    width: 80%; /* Mengurangi ukuran gambar */
+    max-width: 400px; /* Batas maksimum ukuran gambar */
+    height: auto;
+    border-radius: 8px;
+}
+/* Contact Section */
+.contact form {
+    max-width: 600px;
+    margin: 50px auto 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--white);
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.social-btn:hover {
+    transform: translateY(-3px);
+}
+
+.whatsapp {
+    background-color: #25D366;
+}
+
+.whatsapp:hover {
+    background-color: #1DA851;
+}
+
+.email {
+    background-color: var(--secondary-aqua);
+}
+
+.email:hover {
+    background-color: #008f99;
+}
+
+.facebook {
+    background-color: #1877F2;
+}
+
+.facebook:hover {
+    background-color: #145CBF;
+}
+
+.instagram {
+    background-color: #C13584;
+}
+
+.instagram:hover {
+    background-color: #9C2A6A;
+}
+
+.contact form input,
+.contact form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+
+.contact form input:focus,
+.contact form textarea:focus {
+    outline: none;
+    border-color: var(--secondary-aqua);
+    box-shadow: 0 0 0 2px rgba(0, 183, 194, 0.2);
+}
+
+.contact form .btn {
+    width: auto;
+    align-self: flex-start;
+    border: none;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    background-color: #333;
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 50px;
+}
+
+footer p {
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .logo {
+        font-size: 1.5rem;
+    }
+
+    nav ul {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background-color: var(--white);
+        position: absolute;
+        top: 60px;
+        left: 0;
+        border-top: 1px solid #eee;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    nav ul li {
+        margin: 0;
+        text-align: center;
+        padding: 15px 0;
+        border-bottom: 1px solid #eee;
+    }
+
+    nav ul li:last-child {
+        border-bottom: none;
+    }
+
+    .hero {
+        padding-top: 100px;
+        min-height: auto;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero p {
+        font-size: 1.2rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    .work-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .services ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .testimonial-item {
+        padding: 30px;
+    }
+
+    .testimonial-item p {
+        font-size: 1.2rem;
+    }
+
+    .blog-post {
+        padding: 20px;
+    }
+
+    .contact form {
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .social-links {
+        flex-direction: column;
+        align-items: center;
+    }
+    .social-btn {
+        width: 80%;
+    }
+}
